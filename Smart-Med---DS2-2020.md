@@ -13,3 +13,7 @@ Ana Claudia Rossi
 * Gustavo Businhani da Silva - 31725279
 * Aurick Sordi Serrano - 31937187
 * Rodrigo Brandi - 41617908
+
+
+
+![Diagrama1](https://github.com/RodrigoBCS/DS2_2020/blob/master/Diagrama%201.jfif?raw=true)
