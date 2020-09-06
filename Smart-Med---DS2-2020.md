@@ -16,4 +16,6 @@ Ana Claudia Rossi
 
 
 
-![Diagrama1](https://github.com/RodrigoBCS/DS2_2020/blob/master/Diagrama%201.jfif?raw=true)
+![Processos - Diagrama de Atividades](https://github.com/RodrigoBCS/DS2_2020/blob/master/Diagrama%201.jfif?raw=true)
+
+![Domínio - Diagrama de Classes](https://github.com/RodrigoBCS/DS2_2020/blob/master/Diagrama%202.jfif?raw=true)
