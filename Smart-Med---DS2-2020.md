@@ -13,11 +13,12 @@ Sistema médico para agendamento de consulta. O sistema deverá separar paciente
 ![Domínio - Diagrama de Classes](https://github.com/RodrigoBCS/DS2_2020/blob/master/Diagrama%202.jfif?raw=true)
 
 ## 5. Ciclo de vida - Diagrama de Estado
+![Ciclo de vida - Diagrama de Estado](https://github.com/RodrigoBCS/DS2_2020/blob/master/Diagrama%20de%20Estado.png?raw=true)
 
-## 5. Professora
+## 6. Professora
 Ana Claudia Rossi
 
-## 6. Grupo
+## 7. Grupo
 * Gustavo Businhani da Silva - 31725279
 * Aurick Sordi Serrano - 31937187
 * Rodrigo Brandi - 41617908
