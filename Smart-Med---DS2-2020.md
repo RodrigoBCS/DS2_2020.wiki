@@ -12,6 +12,8 @@ Sistema médico para agendamento de consulta. O sistema deverá separar paciente
 ## 4. Domínio - Diagrama de Classes
 ![Domínio - Diagrama de Classes](https://github.com/RodrigoBCS/DS2_2020/blob/master/Diagrama%202.jfif?raw=true)
 
+## 5. Ciclo de vida - Diagrama de Estado
+
 ## 5. Professora
 Ana Claudia Rossi
 
