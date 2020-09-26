@@ -15,7 +15,8 @@ Sistema médico para agendamento de consulta. O sistema deverá separar paciente
 ## 5. Ciclo de vida - Diagrama de Estado
 ![Ciclo de vida - Diagrama de Estado](https://github.com/RodrigoBCS/DS2_2020/blob/master/Diagrama%20de%20Estado.png?raw=true)
 
-## 6. Modelo Análise - Caso de uso
+## 6. Modelo Análise - Casos de Uso
+![Modelo Análise - Casos de Uso](https://github.com/RodrigoBCS/DS2_2020/blob/master/Casos%20de%20Uso.jpeg?raw=true)
 
 ## 7. Detalhamento - Diagrama de Sequência
 
