@@ -19,10 +19,10 @@ Sistema médico para agendamento de consulta. O sistema deverá separar paciente
 ![Modelo Análise - Casos de Uso](https://github.com/RodrigoBCS/DS2_2020/blob/master/Casos%20de%20Uso.jpeg?raw=true)
 
 ## 7. Detalhamento - Diagrama de Sequência
-Cliente
+###Cliente
 ![Diagrama de Sequencia](https://github.com/RodrigoBCS/DS2_2020/blob/master/Diagrama%20de%20sequencia%20Cliente.png?raw=true)
 
-Médico
+###Médico
 
 ## 8. Vídeo Explicativo
 [![Vídeo Explicativo](https://github.com/RodrigoBCS/DS2_2020/blob/master/Video.png?raw=true)](https://www.youtube.com/watch?v=0IrF4Sea2Vw)
