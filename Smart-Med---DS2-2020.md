@@ -15,13 +15,17 @@ Sistema médico para agendamento de consulta. O sistema deverá separar paciente
 ## 5. Ciclo de vida - Diagrama de Estado
 ![Ciclo de vida - Diagrama de Estado](https://github.com/RodrigoBCS/DS2_2020/blob/master/Diagrama%20de%20Estado.png?raw=true)
 
-## 6. Vídeo Explicativo
+## 6. Modelo Análise - Caso de uso
+
+## 7. Detalhamento - Diagrama de Sequência
+
+## 8. Vídeo Explicativo
 [![Vídeo Explicativo](https://github.com/RodrigoBCS/DS2_2020/blob/master/Video.png?raw=true)](https://www.youtube.com/watch?v=0IrF4Sea2Vw)
 
-## 7. Professora
+## 9. Professora
 Ana Claudia Rossi
 
-## 8. Grupo
+## 10. Grupo
 * Gustavo Businhani da Silva - 31725279
 * Aurick Sordi Serrano - 31937187
 * Rodrigo Brandi - 41617908
