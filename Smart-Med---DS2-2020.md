@@ -20,6 +20,7 @@ Sistema médico para agendamento de consulta. O sistema deverá separar paciente
 
 ## 7. Detalhamento - Diagrama de Sequência
 Cliente
+![Diagrama de Sequencia](https://github.com/RodrigoBCS/DS2_2020/blob/master/Diagrama%20de%20sequencia%20Cliente.png?raw=true)
 
 Médico
 
