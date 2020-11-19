@@ -1,0 +1,2 @@
+## Modelo de Projeto - Nível de Componente
+![Modelo de Projeto - Nível de Componente](https://github.com/RodrigoBCS/DS2_2020/blob/master/modelo%20de%20projeto%20-%20n%C3%ADvel%20de%20componente.png?raw=true)
